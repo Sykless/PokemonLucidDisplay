@@ -1,0 +1,13 @@
+
+.tmp/
+.vscode/
+outputImage/
+dist/
+build/
+
+*.toc
+*.zip
+*.pyc
+*.pkg
+*.key
+*.exe
